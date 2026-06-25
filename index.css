@@ -1,0 +1,112 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 23px;
+    border-bottom: 1px solid grey;
+}
+#links{
+    display: flex;
+    gap: 20px;
+    font-size: large;
+}
+#apply{
+    background-color: red;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: 1px solid red;
+    border-radius: 8px;
+    font-size: larger;
+}
+h1{
+    color: brown;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#about{
+    font-size: x-large;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#first{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#first div{
+    border: 2px solid black;
+    padding: 10px;
+    display: flex;
+    gap: 13px;
+    margin: 23px;
+    border-radius:23px ;
+    width: 50%;
+
+}
+#students{
+    display: flex;
+    flex-direction: column;
+        align-items: center;}
+
+
+    #Employers{
+    display: flex;
+    flex-direction: column;
+    align-items: center} 
+
+
+    #Proffesionals{
+    display: flex;
+    flex-direction: column;
+    align-items: center;}
+
+#inner{
+    border: 1px solid black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+#desc{
+    display: flex;
+
+}
+#woman{
+    display: flex;
+    flex-direction: row;
+    margin: 23px;
+    border: 1px solid white;
+    padding: 23px;
+    border-radius: 23px;
+    gap: 10px;
+    font-size: x-large;
+}
+#second-woman{
+    display: flex;
+    flex-direction: row-reverse;
+    margin: 23px;
+    border: 1px solid white;
+    padding: 23px;
+    border-radius: 23px;
+    gap: 10px;
+    font-size: x-large;
+}
+#text{
+    display: flex;
+    flex-direction: column;
+}
+#Third{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+#Third h3{
+ font-family: 'Courier New', Courier, monospace;
+ font-size: x-large;   
+}
+
+  
