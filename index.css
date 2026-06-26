@@ -30,11 +30,16 @@ h1{
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 23px;
+    margin: auto;
 }
 #first{
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+#about h2{
+    margin: 0%;
 }
 #first div{
     border: 2px solid black;
@@ -92,6 +97,7 @@ h1{
     border-radius: 23px;
     gap: 10px;
     font-size: x-large;
+    width: auto;
 }
 #text{
     display: flex;
@@ -109,4 +115,27 @@ h1{
  font-size: x-large;   
 }
 
-  
+
+@media (max-width:768px){
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 0; 
+}
+#first{
+    flex-direction: column;
+
+}
+#desc{
+    flex-direction: column;
+    align-items: center;
+}
+#woman{
+    flex-direction:column;
+}
+#second-woman{
+    flex-direction:column;
+}
+}
+ 
